@@ -2,130 +2,256 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Abhishek Choudhary - Full Stack Developer (MERN) Resume</title>
-<meta name="description" content="Abhishek Choudhary - Full Stack Developer | MERN Stack">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Abhishek Choudhary – Software Developer</title>
 <style>
-  @page { size: A4; margin: 0; }
-  * { margin: 0; padding: 0; box-sizing: border-box; }
-  html, body { background: #fff; }
-  body {
-    font-family: Arial, Helvetica, 'Liberation Sans', sans-serif;
-    font-size: 9.9pt;
-    line-height: 1.34;
-    color: #000;
-    width: 210mm;
-    height: 296.5mm;
-    margin: 0 auto;
-    padding: 11mm 15mm 10mm 15mm;
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    gap: 7px;
+  :root {
+    --ink: #000;
+    --link: #0b3d91;
+    --muted: #333;
+    --page-bg: #e9e9e9;
+    --paper: #fff;
   }
-  a { color: #000; text-decoration: none; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    background: var(--page-bg);
+    font-family: "Times New Roman", Times, "Liberation Serif", serif;
+    color: var(--ink);
+    font-size: 10.5pt;
+    line-height: 1.3;
+    padding: 24px 12px;
+  }
+  .page {
+    width: 210mm;
+    min-height: 297mm;
+    margin: 0 auto;
+    background: var(--paper);
+    padding: 12mm 14mm;
+    box-shadow: 0 2px 12px rgba(0,0,0,.18);
+  }
+  a { color: var(--link); text-decoration: none; }
+  a:hover { text-decoration: underline; }
 
-  header { text-align: center; padding-bottom: 7px; border-bottom: 2px solid #000; }
-  h1 { font-size: 26pt; letter-spacing: 1.4px; font-weight: 700; line-height: 1.1; }
-  .headline { font-size: 12pt; font-weight: 700; margin-top: 4px; }
-  .contact { font-size: 10pt; margin-top: 4px; }
-  .sep { padding: 0 6px; }
+  header { text-align: center; margin-bottom: 6px; }
+  header h1 {
+    margin: 0;
+    font-size: 22pt;
+    letter-spacing: .5px;
+    font-weight: 700;
+  }
+  header .role { font-size: 11.5pt; margin: 1px 0 3px; }
+  header .contact { font-size: 10pt; margin: 1px 0; }
+  header .contact span.sep { margin: 0 4px; }
 
   h2 {
-    font-size: 11.5pt; font-weight: 700; text-transform: uppercase;
-    letter-spacing: 1.4px; border-bottom: 1px solid #000;
-    padding-bottom: 2px; margin-bottom: 6px;
+    font-size: 11pt;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: .4px;
+    margin: 10px 0 4px;
+    padding-bottom: 2px;
+    border-bottom: 1px solid var(--ink);
   }
-  .row { display: flex; justify-content: space-between; align-items: baseline; }
-  .title { font-weight: 700; font-size: 11.2pt; }
-  .sub { font-style: italic; }
-  .date { font-size: 10.4pt; white-space: nowrap; }
-  ul { margin: 3px 0 0 17px; }
-  li { margin-bottom: 3px; text-align: left; }
-  .entry { margin-bottom: 9px; }
-  .entry:last-child { margin-bottom: 0; }
-  .skills p { margin-bottom: 4px; }
-  .tech { font-style: italic; margin: 1px 0 1px 0; }
+
+  p { margin: 0; text-align: justify; }
+
+  .skills p { text-align: left; margin: 1px 0; }
+  .skills b { font-weight: 700; }
+
+  .entry { margin-top: 5px; }
+  .entry-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 12px;
+  }
+  .entry-head .title { font-weight: 700; }
+  .entry-head .date { white-space: nowrap; font-weight: 700; }
+  .entry-sub {
+    display: flex;
+    justify-content: space-between;
+    font-style: italic;
+  }
+  .links { white-space: nowrap; font-weight: 400; font-size: 10pt; }
+  .stack { margin: 1px 0 2px; }
+  .stack b { font-weight: 700; }
+
+  ul { margin: 2px 0 0; padding-left: 18px; }
+  li { margin: 1px 0; text-align: justify; padding-left: 2px; }
+
+  @media (max-width: 800px) {
+    body { padding: 0; background: var(--paper); }
+    .page { width: 100%; min-height: 0; padding: 18px 16px; box-shadow: none; }
+    .entry-head { flex-direction: column; gap: 0; }
+    .entry-sub { flex-direction: column; }
+    .links { white-space: normal; }
+  }
+
+  @media print {
+    @page { size: A4; margin: 0; }
+    body { background: #fff; padding: 0; }
+    .page { box-shadow: none; margin: 0; width: 210mm; min-height: 0; }
+    a { color: var(--link); }
+  }
 </style>
 </head>
 <body>
+<main class="page">
 
-<header>
-  <h1>ABHISHEK CHOUDHARY</h1>
-  <div class="headline">Full Stack Developer | MERN Stack</div>
-  <div class="contact">
-    <a href="mailto:abhishekchoudharyorg@gmail.com">abhishekchoudharyorg@gmail.com</a><span class="sep">|</span>+91-8770552411<span class="sep">|</span>Indore, India
-  </div>
-  <div class="contact">
-    <a href="https://www.linkedin.com/in/abhishek-choudhary-186a1a303">linkedin.com/in/abhishek-choudhary-186a1a303</a><span class="sep">|</span><a href="https://github.com/abhishekc2005">github.com/abhishekc2005</a><span class="sep">|</span><a href="https://acdevportfolio.vercel.app">acdevportfolio.vercel.app</a>
-  </div>
-</header>
+  <header>
+    <h1>ABHISHEK CHOUDHARY</h1>
+    <div class="role">Software Developer</div>
+    <div class="contact">
+      <a href="mailto:abhishekchoudharyorg@gmail.com">abhishekchoudharyorg@gmail.com</a>
+      <span class="sep">|</span>+91-8770552411<span class="sep">|</span>Indore, India
+    </div>
+    <div class="contact">
+      <a href="https://linkedin.com/in/abhishek-choudhary-186a1a303">linkedin.com/in/abhishek-choudhary-186a1a303</a>
+      <span class="sep">|</span>
+      <a href="https://github.com/abhishekc2005">github.com/abhishekc2005</a>
+      <span class="sep">|</span>
+      <a href="https://acdevportfolio.vercel.app">acdevportfolio.vercel.app</a>
+      <span class="sep">|</span>
+      <a href="https://twitter.com/">Twitter</a>
+    </div>
+  </header>
 
-<section>
-  <h2>Professional Summary</h2>
-  <p>Full Stack Developer with 6 months of professional experience at Appzeto, specializing in the MERN Stack (MongoDB, Express.js, React.js, Node.js), Next.js, and TypeScript. Proven track record of designing, developing, and deploying scalable, production-grade web applications with RESTful APIs, cloud deployment, and AI/LLM integration. Final-year B.Tech (CSE &ndash; AI/ML) student with strong fundamentals in Java and software engineering best practices.</p>
-</section>
+  <section>
+    <h2>Professional Summary</h2>
+    <p>
+      Software Developer with 1+ year of experience through internships and freelancing, working on live projects with real users.
+      Build web solutions for clients by understanding their business requirements, using the MERN Stack (MongoDB, Express.js,
+      React.js, Node.js), Next.js and TypeScript. Skilled in RESTful APIs, JWT authentication, cloud deployment and AI/LLM
+      integration. B.Tech CSE (AI/ML) with strong fundamentals in Java.
+    </p>
+  </section>
 
-<section class="skills">
-  <h2>Technical Skills</h2>
-  <p><strong>Languages:</strong> JavaScript (ES6+), TypeScript, Java, HTML5, CSS3</p>
-  <p><strong>Frontend:</strong> React.js, Next.js, Tailwind CSS, Vite, Responsive Web Design</p>
-  <p><strong>Backend:</strong> Node.js, Express.js, RESTful APIs</p>
-  <p><strong>Databases:</strong> MongoDB, MySQL, Redis</p>
-  <p><strong>Cloud &amp; DevOps:</strong> AWS (EC2, S3), Docker, Vercel, Render, MongoDB Atlas, Firebase, Cloudinary</p>
-  <p><strong>AI &amp; Tools:</strong> Groq API (LLaMA), AI-Native / AI-Assisted Development, Git, GitHub, Postman, VS Code, IntelliJ IDEA</p>
-</section>
+  <section class="skills">
+    <h2>Technical Skills</h2>
+    <p><b>Languages:</b> JavaScript (ES6+), TypeScript, Java</p>
+    <p><b>Frontend:</b> React.js, Next.js, HTML, CSS, Tailwind CSS, Vite, Responsive Design</p>
+    <p><b>Backend:</b> Node.js, Express.js, RESTful APIs</p>
+    <p><b>Databases:</b> MongoDB, SQL (MySQL, PostgreSQL, NeonDB), Redis</p>
+    <p><b>Authentication:</b> JWT, Clerk</p>
+    <p><b>Cloud &amp; Deployment:</b> Docker, Vercel, Render, VPS, AWS, MongoDB Atlas, Firebase, Cloudinary</p>
+    <p><b>AI Engineering &amp; Tools:</b> AI/LLM Integration, LangChain, OpenAI API, RAG, Gemini API, Groq API, AI-Native / AI-Assisted
+      Development, Resend API, Git, GitHub, Postman, VS Code, IntelliJ IDEA</p>
+  </section>
 
-<section>
-  <h2>Work Experience</h2>
-  <div class="entry">
-    <div class="row"><span class="title">Full Stack Developer &ndash; Appzeto</span><span class="date">Feb 2026 &ndash; Aug 2026</span></div>
-    <div class="row"><span class="sub">MERN Stack Development</span><span class="date sub">Indore, India</span></div>
+  <section>
+    <h2>Work Experience</h2>
+
+    <div class="entry">
+      <div class="entry-head">
+        <span class="title">Full Stack Developer – Appzeto</span>
+        <span class="date">Feb 2026 – Aug 2026</span>
+      </div>
+      <div class="entry-sub"><span>Indore, India</span></div>
+      <ul>
+        <li>Designed, developed, and deployed full-stack web applications using the MERN Stack in a live production environment.</li>
+        <li>Delivered multiple client-facing projects, focusing on scalability, performance optimization and maintainable code.</li>
+        <li>Collaborated with cross-functional teams to ship features and manage deployments on modern cloud platforms.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="entry-head">
+        <span class="title">Full Stack Developer Intern – Prabisha Consulting</span>
+        <span class="date">Sept 2025 – Feb 2026</span>
+      </div>
+      <div class="entry-sub"><span>London, UK (Remote)</span></div>
+      <ul>
+        <li>Built Global Indians Info, a live digital media platform delivering news and insights to the global Indian community,
+          especially NRIs, using Next.js, TypeScript, MySQL and Docker.</li>
+        <li>Developed a magazine-style experience where writers publish articles on NRI news, lifestyle, business, culture and careers.
+          Live: <a href="https://globalindiansinfo.com">globalindiansinfo.com</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>Projects</h2>
+
+    <div class="entry">
+      <div class="entry-head">
+        <span class="title">InDoc – AI-Powered PDF Summarization</span>
+        <span class="links"><a href="#">Live Demo</a> | <a href="#">GitHub</a></span>
+      </div>
+      <div class="stack"><b>Tech Stack:</b> Next.js, React.js, LangChain, OpenAI API, Gemini API, NeonDB, Clerk, Stripe, UploadThing, Docker</div>
+      <ul>
+        <li>Built a full-stack AI SaaS application with a RAG pipeline over user-uploaded PDFs (up to 32MB), generating structured LLM
+          summaries with LangChain and OpenAI GPT-4o.</li>
+        <li>Improved reliability with exponential-backoff retries and an automatic Gemini fallback on OpenAI rate limits.</li>
+        <li>Integrated Clerk authentication, Stripe subscription billing, UploadThing file handling and PostgreSQL storage with Next.js
+          server actions.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="entry-head">
+        <span class="title">CodeReviewAI – AI-Powered Code Review Platform</span>
+        <span class="links"><a href="#">Live Demo</a> | <a href="#">GitHub</a></span>
+      </div>
+      <div class="stack"><b>Tech Stack:</b> React.js, TypeScript, Node.js, Express.js, MongoDB, JWT, Groq API, Resend, Docker, REST APIs, Vercel, Render</div>
+      <ul>
+        <li>Developed a full-stack AI code review platform that checks multiple programming languages for bugs, security issues,
+          performance bottlenecks and edge cases using LLM integration.</li>
+        <li>Built GitHub repository analysis and AI code correction, with syntax-highlighted editing and before-and-after comparison.</li>
+        <li>Implemented JWT authentication (bcrypt, HTTP-only cookies), time-limited password reset via Resend and per-user AI
+          usage limits.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="entry-head">
+        <span class="title">ItzoFood – Food Delivery, Quick Commerce &amp; HRMS/EMS Platform</span>
+        <span class="links"><a href="#">Live Website</a></span>
+      </div>
+      <div class="stack"><b>Tech Stack:</b> React.js, Node.js, Express.js, MongoDB, Redis, Firebase, Cloudinary</div>
+      <ul>
+        <li>Built a live full-stack MERN platform with six modules, including Food Delivery, Quick Commerce and HRMS/EMS
+          (workforce management), as part of my work at Appzeto.</li>
+        <li>Running as a live project with real users, available as a web app and on the Play Store with 100+ downloads.</li>
+        <li>Integrated Redis for performance, Firebase for notifications and Cloudinary for media management.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="entry-head">
+        <span class="title">Avika Trading Company – Business Website</span>
+        <span class="links"><a href="#">Live Website</a></span>
+      </div>
+      <div class="stack"><b>Tech Stack:</b> React.js, TypeScript, EmailJS</div>
+      <ul>
+        <li>Built a live business website for a premium natural honey supplier as freelance work, with a fully functional contact
+          system for customer enquiries and bulk orders.</li>
+        <li>Used by the business to showcase products to customers, receive orders and simplify communication.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>Education</h2>
+    <div class="entry">
+      <div class="entry-head">
+        <span class="title">B.Tech – Computer Science &amp; Engineering (AI/ML)</span>
+        <span class="date">Sept 2023 – April 2027</span>
+      </div>
+      <div class="entry-sub" style="font-style:normal;">
+        <span>IES IPS Academy, Indore (Affiliated to RGPV Bhopal)</span>
+        <span><b>CGPA:</b> 7.6</span>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Certifications &amp; Achievements</h2>
     <ul>
-      <li>Designed, developed, and deployed full-stack web applications using the MERN Stack in a live production environment.</li>
-      <li>Delivered multiple client-facing projects with a strong focus on scalability, performance optimization, and maintainable code.</li>
-      <li>Collaborated with cross-functional teams to ship features and manage deployments on modern cloud platforms.</li>
+      <li>NPTEL – Programming in Java: scored 92%, AIR Top 5% (Nov 2025)</li>
     </ul>
-  </div>
-</section>
+  </section>
 
-<section>
-  <h2>Projects</h2>
-
-  <div class="entry">
-    <div class="row"><span class="title">CodeReviewAI &ndash; AI-Powered Code Review Platform</span><span class="date sub">Personal Project</span></div>
-    <div class="tech">React.js, Node.js, Express.js, Groq API (LLaMA), PrismJS, Vercel, Render</div>
-    <ul>
-      <li>Built a full-stack AI-powered code review platform that analyzes source code and generates structured feedback on code quality, bugs, performance, security, maintainability, and best practices.</li>
-      <li>Integrated Groq API with LLaMA-based LLMs through a Node.js/Express.js REST API, using prompt engineering to automate contextual code analysis and generate actionable developer feedback.</li>
-      <li>Developed a responsive React.js interface with PrismJS syntax highlighting and deployed the application on Vercel (frontend) and Render (backend) for an end-to-end cloud-based workflow.</li>
-    </ul>
-  </div>
-
-  <div class="entry">
-    <div class="row"><span class="title">ItzoFood &ndash; Food Delivery, Quick Commerce &amp; HRMS/EMS Platform</span><span class="date sub">Live Project | Appzeto</span></div>
-    <div class="tech">React.js, Node.js, Express.js, MongoDB, Redis, Firebase, Cloudinary</div>
-    <ul>
-      <li>Built a full-stack MERN application combining Food Delivery, Quick Commerce, and an enterprise HRMS/EMS (workforce management) system in a live production environment.</li>
-      <li>Designed a unified, scalable architecture serving three distinct product lines under a single platform.</li>
-      <li>Integrated Redis, Firebase, and Cloudinary for performance, backend services, and media management.</li>
-      <li>Used AI-assisted and AI-native development tools to enhance productivity and accelerate development cycles.</li>
-    </ul>
-  </div>
-</section>
-
-<section>
-  <h2>Education</h2>
-  <div class="row"><span class="title">B.Tech &ndash; Computer Science &amp; Engineering (AI/ML)</span><span class="date">Sept 2023 &ndash; May 2027</span></div>
-  <div class="row"><span class="sub">IES IPS Academy, Indore (Affiliated to RGPV Bhopal)</span><span class="date">CGPA: 7.6</span></div>
-</section>
-
-<section>
-  <h2>Certifications &amp; Achievements</h2>
-  <ul>
-    <li>NPTEL &ndash; Programming in Java: scored 92% (Nov 2025)</li>
-  </ul>
-</section>
-
+</main>
 </body>
 </html>
